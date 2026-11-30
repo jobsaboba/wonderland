@@ -1,6 +1,6 @@
 {
   "date": "2026-11-30",
-  "updated": "2026-11-30T18:02:25+0000",
+  "updated": "2026-11-30T18:33:49+0000",
   "races": [
     {
       "time": "17:00",
@@ -83,11 +83,11 @@
           "days": 26,
           "odds": "5/1",
           "mark": null,
-          "pos": 0,
-          "res": null,
+          "pos": 6,
+          "res": "LOSE",
           "stake": 192.98,
-          "ret": null,
-          "bank": 19298.15
+          "ret": -192.98,
+          "bank": 19105.17
         },
         {
           "rank": 2,
@@ -98,10 +98,10 @@
           "odds": "16/1",
           "mark": null,
           "pos": 0,
-          "res": null,
-          "stake": 192.98,
+          "res": "NR",
+          "stake": 191.05,
           "ret": null,
-          "bank": 19298.15
+          "bank": 19105.17
         }
       ]
     },
@@ -124,9 +124,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 192.98,
+          "stake": 191.05,
           "ret": null,
-          "bank": 19298.15
+          "bank": 19105.17
         }
       ]
     },
@@ -149,9 +149,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 192.98,
+          "stake": 191.05,
           "ret": null,
-          "bank": 19298.15
+          "bank": 19105.17
         }
       ]
     },
@@ -174,9 +174,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 192.98,
+          "stake": 191.05,
           "ret": null,
-          "bank": 19298.15
+          "bank": 19105.17
         }
       ]
     }
@@ -184,6 +184,6 @@
   "bank": {
     "start": 18575.43,
     "stake": 185.75,
-    "end": 19298.15
+    "end": 19105.17
   }
 }
