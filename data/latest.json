@@ -1,189 +1,217 @@
 {
-  "date": "2026-11-30",
-  "updated": "2026-11-30T23:32:02+0000",
+  "date": "2026-12-01",
+  "updated": "2026-12-01T05:00:11+0000",
   "races": [
     {
-      "time": "17:00",
+      "time": "16:15",
       "meeting": "Wolverhampton",
-      "name": "Midnite A Next Generation Betting App Handicap",
+      "name": "AWC Season 14 Has Begun Apprentice Handicap",
       "class": "6",
-      "distance": "5f 21y",
-      "riders": 11,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Gustav Graves",
-          "jockey": "Jack Doughty",
-          "cd": 7,
-          "days": 7,
-          "odds": "5/1",
-          "mark": null,
-          "pos": 5,
-          "res": "LOSE",
-          "stake": 185.75,
-          "ret": -185.75,
-          "bank": 18389.68
-        },
-        {
-          "rank": 2,
-          "horse": "Kipp Kelly",
-          "jockey": "Joanna Mason",
-          "cd": 1,
-          "days": 27,
-          "odds": "6/1",
-          "mark": null,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 183.9,
-          "ret": 1103.4,
-          "bank": 19493.08
-        }
-      ]
-    },
-    {
-      "time": "17:45",
-      "meeting": "Kempton",
-      "name": "Try Unibet's New Smartview Racecards Handicap",
-      "class": "4",
-      "distance": "6f",
+      "distance": "1m 142y",
       "riders": 12,
       "settled": true,
       "sel": [
         {
           "rank": 1,
-          "horse": "Amazonian Dream",
-          "jockey": "Lewis Edmunds",
+          "horse": "Sant Alessio",
+          "jockey": "Jack Callan",
           "cd": 1,
-          "days": 13,
-          "odds": "13/2",
+          "days": 7,
+          "odds": "5/1",
           "mark": null,
-          "pos": 10,
-          "res": "LOSE",
-          "stake": 194.93,
-          "ret": -194.93,
-          "bank": 19298.15
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
+          "bank": 18537.73
+        },
+        {
+          "rank": 2,
+          "horse": "San Juanito",
+          "jockey": "Alfie Redman",
+          "cd": 2,
+          "days": 11,
+          "odds": "14/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
+          "bank": 18537.73
         }
       ]
     },
     {
       "time": "18:15",
-      "meeting": "Kempton",
-      "name": "Try Unibet's New Improved Acca Boosts Handicap",
-      "class": "6",
-      "distance": "6f",
-      "riders": 12,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Early Release",
-          "jockey": "Charles Bishop",
-          "cd": 2,
-          "days": 26,
-          "odds": "5/1",
-          "mark": null,
-          "pos": 6,
-          "res": "LOSE",
-          "stake": 192.98,
-          "ret": -192.98,
-          "bank": 19105.17
-        },
-        {
-          "rank": 2,
-          "horse": "Holbache",
-          "jockey": "Tom Kiely-Marshall",
-          "cd": 2,
-          "days": 24,
-          "odds": "16/1",
-          "mark": null,
-          "pos": 0,
-          "res": "NR",
-          "stake": 191.05,
-          "ret": null,
-          "bank": 19105.17
-        }
-      ]
-    },
-    {
-      "time": "18:30",
       "meeting": "Wolverhampton",
-      "name": "AWC Finals Day At Newcastle 26th March Fillies' Handicap",
-      "class": "5",
-      "distance": "6f 20y",
+      "name": "AWC Finals Day At Newcastle 26th March Handicap (Div 1)",
+      "class": "6",
+      "distance": "7f 36y",
       "riders": 10,
       "settled": true,
       "sel": [
         {
           "rank": 1,
-          "horse": "Fair Y Isle",
-          "jockey": "Joe Leavy",
+          "horse": "Groundsman",
+          "jockey": "C Lee",
           "cd": 1,
-          "days": 25,
-          "odds": "20/1",
+          "days": 28,
+          "odds": "33/1",
           "mark": null,
-          "pos": 5,
-          "res": "LOSE",
-          "stake": 191.05,
-          "ret": -191.05,
-          "bank": 18914.12
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
+          "bank": 18537.73
         }
       ]
     },
     {
-      "time": "19:30",
+      "time": "18:45",
       "meeting": "Wolverhampton",
-      "name": "AWC Season 14 Has Begun Handicap",
+      "name": "AWC Finals Day At Newcastle 26th March Handicap (Div 2)",
       "class": "6",
-      "distance": "1m 142y",
-      "riders": 13,
+      "distance": "7f 36y",
+      "riders": 10,
       "settled": true,
       "sel": [
         {
           "rank": 1,
-          "horse": "Cloch Nua",
-          "jockey": "Zak Wheatley",
+          "horse": "Sanditon",
+          "jockey": "Jack Callan",
           "cd": 1,
-          "days": 24,
-          "odds": "8/1",
+          "days": 7,
+          "odds": "5/1",
           "mark": null,
-          "pos": 11,
-          "res": "LOSE",
-          "stake": 189.14,
-          "ret": -189.14,
-          "bank": 18724.98
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
+          "bank": 18537.73
+        },
+        {
+          "rank": 2,
+          "horse": "Bomb Squad",
+          "jockey": "P J McDonald",
+          "cd": 2,
+          "days": 12,
+          "odds": "25/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
+          "bank": 18537.73
         }
       ]
     },
     {
-      "time": "20:30",
+      "time": "19:15",
       "meeting": "Wolverhampton",
-      "name": "Midnite Aint Your Grandads Bookie Handicap",
-      "class": "6",
+      "name": "ARC 1M Bonus Handicap",
+      "class": "4",
+      "distance": "7f 36y",
+      "riders": 12,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Packetofbiscuits",
+          "jockey": "Tyler Heard",
+          "cd": 1,
+          "days": 14,
+          "odds": "4/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
+          "bank": 18537.73
+        },
+        {
+          "rank": 2,
+          "horse": "Chalk Mountain",
+          "jockey": "Alfie Redman",
+          "cd": 3,
+          "days": 13,
+          "odds": "9/2",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
+          "bank": 18537.73
+        }
+      ]
+    },
+    {
+      "time": "19:45",
+      "meeting": "Wolverhampton",
+      "name": "Make The Move To Midnite Handicap",
+      "class": "4",
       "distance": "1m 1f 104y",
-      "riders": 13,
+      "riders": 8,
       "settled": true,
       "sel": [
         {
           "rank": 1,
-          "horse": "Arlecchino's Rex",
-          "jockey": "Jason Watson",
+          "horse": "Great Blasket",
+          "jockey": "Oliver Hoodless",
           "cd": 1,
-          "days": 27,
-          "odds": "8/1",
+          "days": 11,
+          "odds": "9/2",
           "mark": null,
-          "pos": 6,
-          "res": "LOSE",
-          "stake": 187.25,
-          "ret": -187.25,
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
+          "bank": 18537.73
+        },
+        {
+          "rank": 2,
+          "horse": "Zryan",
+          "jockey": "C J Whiteley",
+          "cd": 1,
+          "days": 14,
+          "odds": "25/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
+          "bank": 18537.73
+        }
+      ]
+    },
+    {
+      "time": "20:15",
+      "meeting": "Wolverhampton",
+      "name": "Midnite A Next Generation Betting App Handicap (GBBPlus Race)",
+      "class": "4",
+      "distance": "1m 4f 51y",
+      "riders": 7,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Nolton Cross",
+          "jockey": "H Crouch",
+          "cd": 3,
+          "days": 26,
+          "odds": "11/2",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 185.38,
+          "ret": null,
           "bank": 18537.73
         }
       ]
     }
   ],
   "bank": {
-    "start": 18575.43,
-    "stake": 185.75,
+    "start": 18537.73,
+    "stake": 185.38,
     "end": 18537.73
   }
 }
