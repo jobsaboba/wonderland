@@ -1,13 +1,13 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-01T20:32:46+0000",
+  "updated": "2026-12-01T21:02:43+0000",
   "races": [
     {
       "time": "15:00",
       "meeting": "Southwell",
       "name": "AWC Finals Day At Newcastle 26th March Handicap",
       "class": "4",
-      "distance": "1m 14y",
+      "distance": "1m 13y",
       "riders": 11,
       "settled": true,
       "sel": [
@@ -32,7 +32,7 @@
       "meeting": "Southwell",
       "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Div 2)",
       "class": "6",
-      "distance": "7f 15y",
+      "distance": "7f 14y",
       "riders": 12,
       "settled": true,
       "sel": [
@@ -124,7 +124,7 @@
       "meeting": "Southwell",
       "name": "Midnite A Next Generation Betting App Handicap",
       "class": "2",
-      "distance": "6f 17y",
+      "distance": "6f 16y",
       "riders": 9,
       "settled": true,
       "sel": [
