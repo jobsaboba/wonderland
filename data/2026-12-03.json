@@ -1,0 +1,150 @@
+{
+  "date": "2026-12-03",
+  "updated": "2026-12-02T21:02:31+0000",
+  "races": [
+    {
+      "time": "16:30",
+      "meeting": "Southwell",
+      "name": "Midnite Built Different Handicap",
+      "class": "5",
+      "distance": "4f 214y",
+      "riders": 12,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Blinky",
+          "jockey": "Cam Hardie",
+          "cd": 1,
+          "days": 14,
+          "odds": "14/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
+        }
+      ]
+    },
+    {
+      "time": "17:30",
+      "meeting": "Southwell",
+      "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "class": "5",
+      "distance": "1m 3f 23y",
+      "riders": 10,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Tortured Soul",
+          "jockey": "C Lee",
+          "cd": 3,
+          "days": 12,
+          "odds": "5/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
+        }
+      ]
+    },
+    {
+      "time": "18:45",
+      "meeting": "Chelmsford City",
+      "name": "Midnite Built Different Handicap",
+      "class": "4",
+      "distance": "5f",
+      "riders": 6,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Tan Rapido",
+          "jockey": "Paddy Bradley",
+          "cd": 1,
+          "days": 12,
+          "odds": "4/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
+        }
+      ]
+    },
+    {
+      "time": "20:15",
+      "meeting": "Chelmsford City",
+      "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+      "class": "4",
+      "distance": "1m 2f",
+      "riders": 5,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Wyld Bill",
+          "jockey": "Laura Pearson",
+          "cd": 2,
+          "days": 11,
+          "odds": "12/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Southwell",
+      "name": "Midnite Its Actually Pretty Good Handicap",
+      "class": "6",
+      "distance": "6f 16y",
+      "riders": 9,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Fantasy Obsessor",
+          "jockey": "Jason Hart",
+          "cd": 1,
+          "days": 7,
+          "odds": "6/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
+        },
+        {
+          "rank": 2,
+          "horse": "Delagate This Lord",
+          "jockey": "Billy Garritty",
+          "cd": 1,
+          "days": 8,
+          "odds": "6/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
+        }
+      ]
+    }
+  ],
+  "bank": {
+    "start": 26472.11,
+    "stake": 264.72,
+    "end": 26472.11
+  }
+}

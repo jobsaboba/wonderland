@@ -1,387 +1,150 @@
 {
-  "date": "2026-12-02",
-  "updated": "2026-12-02T20:32:49+0000",
+  "date": "2026-12-03",
+  "updated": "2026-12-02T21:02:31+0000",
   "races": [
-    {
-      "time": "15:00",
-      "meeting": "Southwell",
-      "name": "AWC Finals Day At Newcastle 26th March Handicap",
-      "class": "4",
-      "distance": "1m 13y",
-      "riders": 11,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Hale End",
-          "jockey": "Sean Kirrane",
-          "cd": 1,
-          "days": 15,
-          "odds": "14/1",
-          "mark": null,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 200.46,
-          "ret": 701.61,
-          "bank": 20747.44
-        }
-      ]
-    },
     {
       "time": "16:30",
       "meeting": "Southwell",
-      "name": "AW Trials Day - Lingfield 2nd Jan 2027 Handicap (Div 2)",
-      "class": "6",
-      "distance": "7f 14y",
+      "name": "Midnite Built Different Handicap",
+      "class": "5",
+      "distance": "4f 214y",
       "riders": 12,
       "settled": true,
       "sel": [
         {
           "rank": 1,
-          "horse": "Ardaddy",
-          "jockey": "Alistair Rawlinson",
-          "cd": 1,
-          "days": 11,
-          "odds": "10/1",
-          "mark": null,
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 207.47,
-          "ret": 518.67,
-          "bank": 21266.11
-        },
-        {
-          "rank": 2,
-          "horse": "Mickey Mongoose",
-          "jockey": "D Fentiman",
-          "cd": 2,
-          "days": 7,
-          "odds": "20/1",
-          "mark": null,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 212.66,
-          "ret": 1063.3,
-          "bank": 22329.41
-        }
-      ]
-    },
-    {
-      "time": "17:10",
-      "meeting": "Dundalk",
-      "name": "Saddle Cocktail Bar At Dundalk Stadium Handicap",
-      "class": "",
-      "distance": "7f",
-      "riders": 17,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Phoenix Pairc",
-          "jockey": "Leigh Roche",
+          "horse": "Blinky",
+          "jockey": "Cam Hardie",
           "cd": 1,
           "days": 14,
-          "odds": "8/1",
-          "mark": null,
-          "pos": 14,
-          "res": "LOSE",
-          "stake": 223.29,
-          "ret": -223.29,
-          "bank": 22106.12
-        },
-        {
-          "rank": 2,
-          "horse": "Darkdeserthighway",
-          "jockey": "Seamie Heffernan",
-          "cd": 1,
-          "days": 21,
           "odds": "14/1",
           "mark": null,
-          "pos": 9,
-          "res": "LOSE",
-          "stake": 221.06,
-          "ret": -221.06,
-          "bank": 21885.06
-        },
-        {
-          "rank": 3,
-          "horse": "Thaloria",
-          "jockey": "Kian McNally",
-          "cd": 1,
-          "days": 5,
-          "odds": "20/1",
-          "mark": null,
-          "pos": 5,
-          "res": "LOSE",
-          "stake": 218.85,
-          "ret": -218.85,
-          "bank": 21666.21
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
         }
       ]
     },
     {
       "time": "17:30",
       "meeting": "Southwell",
-      "name": "Midnite A Next Generation Betting App Handicap",
-      "class": "2",
+      "name": "Midnite Ain't Your Grandad's Bookie Handicap",
+      "class": "5",
+      "distance": "1m 3f 23y",
+      "riders": 10,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Tortured Soul",
+          "jockey": "C Lee",
+          "cd": 3,
+          "days": 12,
+          "odds": "5/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
+        }
+      ]
+    },
+    {
+      "time": "18:45",
+      "meeting": "Chelmsford City",
+      "name": "Midnite Built Different Handicap",
+      "class": "4",
+      "distance": "5f",
+      "riders": 6,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Tan Rapido",
+          "jockey": "Paddy Bradley",
+          "cd": 1,
+          "days": 12,
+          "odds": "4/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
+        }
+      ]
+    },
+    {
+      "time": "20:15",
+      "meeting": "Chelmsford City",
+      "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
+      "class": "4",
+      "distance": "1m 2f",
+      "riders": 5,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Wyld Bill",
+          "jockey": "Laura Pearson",
+          "cd": 2,
+          "days": 11,
+          "odds": "12/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
+        }
+      ]
+    },
+    {
+      "time": "20:30",
+      "meeting": "Southwell",
+      "name": "Midnite Its Actually Pretty Good Handicap",
+      "class": "6",
       "distance": "6f 16y",
       "riders": 9,
       "settled": true,
       "sel": [
         {
           "rank": 1,
-          "horse": "Betsen",
-          "jockey": "Jack Doughty",
+          "horse": "Fantasy Obsessor",
+          "jockey": "Jason Hart",
           "cd": 1,
-          "days": 5,
-          "odds": "16/1",
-          "mark": null,
-          "pos": 9,
-          "res": "LOSE",
-          "stake": 216.66,
-          "ret": -216.66,
-          "bank": 21449.55
-        }
-      ]
-    },
-    {
-      "time": "17:40",
-      "meeting": "Dundalk",
-      "name": "Now Racing Every Wednesday At Dundalk Handicap (0-60)",
-      "class": "",
-      "distance": "6f",
-      "riders": 17,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Inishmot Prince",
-          "jockey": "James Ryan",
-          "cd": 4,
-          "days": 12,
-          "odds": "13/2",
-          "mark": null,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 214.5,
-          "ret": 348.56,
-          "bank": 21798.11
-        },
-        {
-          "rank": 2,
-          "horse": "Sovereign Banter",
-          "jockey": "Reserve 3",
-          "cd": 1,
-          "days": 12,
-          "odds": "11/1",
-          "mark": null,
-          "pos": 0,
-          "res": "NR",
-          "stake": 217.98,
-          "ret": null,
-          "bank": 21798.11
-        }
-      ]
-    },
-    {
-      "time": "17:50",
-      "meeting": "Newcastle",
-      "name": "AWC Season 14 Has Begun Handicap (Div 1)",
-      "class": "5",
-      "distance": "7f 14y",
-      "riders": 10,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Flowstate",
-          "jockey": "Mark Winn",
-          "cd": 4,
-          "days": 15,
-          "odds": "12/1",
-          "mark": -4,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 217.98,
-          "ret": 2615.76,
-          "bank": 24413.87
-        }
-      ]
-    },
-    {
-      "time": "18:20",
-      "meeting": "Newcastle",
-      "name": "AWC Season 14 Has Begun Handicap (Div 2)",
-      "class": "5",
-      "distance": "7f 14y",
-      "riders": 9,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Jkr Cobbler",
-          "jockey": "Cara Tuke",
-          "cd": 2,
-          "days": 11,
-          "odds": "10/1",
-          "mark": null,
-          "pos": 0,
-          "res": "NR",
-          "stake": 244.14,
-          "ret": null,
-          "bank": 24413.87
-        }
-      ]
-    },
-    {
-      "time": "18:45",
-      "meeting": "Dundalk",
-      "name": "Dundalk Stadium Gift Vouchers Available Online Handicap",
-      "class": "",
-      "distance": "1m 2f 150y",
-      "riders": 11,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Honouramongthieves",
-          "jockey": "Rory Cleary",
-          "cd": 1,
-          "days": 19,
+          "days": 7,
           "odds": "6/1",
           "mark": null,
-          "pos": 4,
-          "res": "LOSE",
-          "stake": 244.14,
-          "ret": -244.14,
-          "bank": 24169.73
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
+          "bank": 26472.11
         },
         {
           "rank": 2,
-          "horse": "Unterberg",
-          "jockey": "Rory Mulligan",
-          "cd": 2,
-          "days": 19,
-          "odds": "10/1",
-          "mark": null,
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 241.7,
-          "ret": 604.25,
-          "bank": 24773.98
-        }
-      ]
-    },
-    {
-      "time": "18:50",
-      "meeting": "Newcastle",
-      "name": "Midnite Ain't Your Grandad's Bookie Handicap",
-      "class": "5",
-      "distance": "6f",
-      "riders": 11,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Brave Traveller",
-          "jockey": "P Mulrennan",
+          "horse": "Delagate This Lord",
+          "jockey": "Billy Garritty",
           "cd": 1,
-          "days": 9,
-          "odds": "4/1",
-          "mark": null,
-          "pos": 8,
-          "res": "LOSE",
-          "stake": 247.74,
-          "ret": -247.74,
-          "bank": 24526.24
-        },
-        {
-          "rank": 2,
-          "horse": "Pit Boss",
-          "jockey": "A Mullen",
-          "cd": 2,
-          "days": 26,
+          "days": 8,
           "odds": "6/1",
           "mark": null,
-          "pos": 9,
-          "res": "LOSE",
-          "stake": 245.26,
-          "ret": -245.26,
-          "bank": 24280.98
-        },
-        {
-          "rank": 3,
-          "horse": "Judgment Call",
-          "jockey": "Alfie Redman",
-          "cd": 1,
-          "days": 15,
-          "odds": "20/1",
-          "mark": null,
-          "pos": 11,
-          "res": "LOSE",
-          "stake": 242.81,
-          "ret": -242.81,
-          "bank": 24038.17
-        }
-      ]
-    },
-    {
-      "time": "19:20",
-      "meeting": "Newcastle",
-      "name": "Make The Move To Midnite Handicap",
-      "class": "6",
-      "distance": "6f",
-      "riders": 14,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Uncle Sam",
-          "jockey": "Callum Rodriguez",
-          "cd": 1,
-          "days": 11,
-          "odds": "9/2",
-          "mark": null,
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 240.38,
-          "ret": 270.43,
-          "bank": 24308.6
-        },
-        {
-          "rank": 2,
-          "horse": "Spun To Gold",
-          "jockey": "Lauren Young",
-          "cd": 2,
-          "days": 9,
-          "odds": "8/1",
-          "mark": null,
-          "pos": 9,
-          "res": "LOSE",
-          "stake": 243.09,
-          "ret": -243.09,
-          "bank": 24065.51
-        },
-        {
-          "rank": 3,
-          "horse": "Teardrops",
-          "jockey": "Darragh O'Sullivan",
-          "cd": 3,
-          "days": 9,
-          "odds": "10/1",
-          "mark": null,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 240.66,
-          "ret": 2406.6,
+          "pos": 0,
+          "res": null,
+          "stake": 264.72,
+          "ret": null,
           "bank": 26472.11
         }
       ]
     }
   ],
   "bank": {
-    "start": 20045.83,
-    "stake": 200.46,
+    "start": 26472.11,
+    "stake": 264.72,
     "end": 26472.11
   }
 }
