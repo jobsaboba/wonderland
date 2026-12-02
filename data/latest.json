@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T16:32:59+0000",
+  "updated": "2026-12-02T17:02:54+0000",
   "races": [
     {
       "time": "15:00",
@@ -44,11 +44,11 @@
           "days": 11,
           "odds": "10/1",
           "mark": null,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 207.47,
-          "ret": null,
-          "bank": 20747.44
+          "ret": 518.67,
+          "bank": 21266.11
         },
         {
           "rank": 2,
@@ -58,11 +58,11 @@
           "days": 7,
           "odds": "20/1",
           "mark": null,
-          "pos": 0,
-          "res": null,
-          "stake": 207.47,
-          "ret": null,
-          "bank": 20747.44
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 212.66,
+          "ret": 1063.3,
+          "bank": 22329.41
         }
       ]
     },
@@ -85,9 +85,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         },
         {
           "rank": 2,
@@ -99,9 +99,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         },
         {
           "rank": 3,
@@ -113,9 +113,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         }
       ]
     },
@@ -138,9 +138,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         }
       ]
     },
@@ -163,9 +163,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         },
         {
           "rank": 2,
@@ -177,9 +177,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         }
       ]
     },
@@ -202,9 +202,9 @@
           "mark": -4,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         }
       ]
     },
@@ -227,9 +227,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         }
       ]
     },
@@ -252,9 +252,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         },
         {
           "rank": 2,
@@ -266,9 +266,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         }
       ]
     },
@@ -291,9 +291,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         },
         {
           "rank": 2,
@@ -305,9 +305,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         },
         {
           "rank": 3,
@@ -319,9 +319,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         }
       ]
     },
@@ -344,9 +344,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         },
         {
           "rank": 2,
@@ -358,9 +358,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         },
         {
           "rank": 3,
@@ -372,9 +372,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 207.47,
+          "stake": 223.29,
           "ret": null,
-          "bank": 20747.44
+          "bank": 22329.41
         }
       ]
     }
@@ -382,6 +382,6 @@
   "bank": {
     "start": 20045.83,
     "stake": 200.46,
-    "end": 20747.44
+    "end": 22329.41
   }
 }
