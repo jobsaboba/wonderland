@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "updated": "2026-12-02T17:32:58+0000",
+  "updated": "2026-12-02T18:03:02+0000",
   "races": [
     {
       "time": "15:00",
@@ -136,11 +136,11 @@
           "days": 5,
           "odds": "16/1",
           "mark": null,
-          "pos": 0,
-          "res": null,
+          "pos": 9,
+          "res": "LOSE",
           "stake": 216.66,
-          "ret": null,
-          "bank": 21666.21
+          "ret": -216.66,
+          "bank": 21449.55
         }
       ]
     },
@@ -161,11 +161,11 @@
           "days": 12,
           "odds": "13/2",
           "mark": null,
-          "pos": 0,
-          "res": null,
-          "stake": 216.66,
-          "ret": null,
-          "bank": 21666.21
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 214.5,
+          "ret": 348.56,
+          "bank": 21798.11
         },
         {
           "rank": 2,
@@ -176,10 +176,10 @@
           "odds": "11/1",
           "mark": null,
           "pos": 0,
-          "res": null,
-          "stake": 216.66,
+          "res": "NR",
+          "stake": 217.98,
           "ret": null,
-          "bank": 21666.21
+          "bank": 21798.11
         }
       ]
     },
@@ -200,11 +200,11 @@
           "days": 15,
           "odds": "12/1",
           "mark": -4,
-          "pos": 0,
-          "res": null,
-          "stake": 216.66,
-          "ret": null,
-          "bank": 21666.21
+          "pos": 1,
+          "res": "WIN",
+          "stake": 217.98,
+          "ret": 2615.76,
+          "bank": 24413.87
         }
       ]
     },
@@ -227,9 +227,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 216.66,
+          "stake": 244.14,
           "ret": null,
-          "bank": 21666.21
+          "bank": 24413.87
         }
       ]
     },
@@ -252,9 +252,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 216.66,
+          "stake": 244.14,
           "ret": null,
-          "bank": 21666.21
+          "bank": 24413.87
         },
         {
           "rank": 2,
@@ -266,9 +266,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 216.66,
+          "stake": 244.14,
           "ret": null,
-          "bank": 21666.21
+          "bank": 24413.87
         }
       ]
     },
@@ -291,9 +291,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 216.66,
+          "stake": 244.14,
           "ret": null,
-          "bank": 21666.21
+          "bank": 24413.87
         },
         {
           "rank": 2,
@@ -305,9 +305,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 216.66,
+          "stake": 244.14,
           "ret": null,
-          "bank": 21666.21
+          "bank": 24413.87
         },
         {
           "rank": 3,
@@ -319,9 +319,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 216.66,
+          "stake": 244.14,
           "ret": null,
-          "bank": 21666.21
+          "bank": 24413.87
         }
       ]
     },
@@ -344,9 +344,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 216.66,
+          "stake": 244.14,
           "ret": null,
-          "bank": 21666.21
+          "bank": 24413.87
         },
         {
           "rank": 2,
@@ -358,9 +358,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 216.66,
+          "stake": 244.14,
           "ret": null,
-          "bank": 21666.21
+          "bank": 24413.87
         },
         {
           "rank": 3,
@@ -372,9 +372,9 @@
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 216.66,
+          "stake": 244.14,
           "ret": null,
-          "bank": 21666.21
+          "bank": 24413.87
         }
       ]
     }
@@ -382,6 +382,6 @@
   "bank": {
     "start": 20045.83,
     "stake": 200.46,
-    "end": 21666.21
+    "end": 24413.87
   }
 }
