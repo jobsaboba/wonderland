@@ -1,150 +1,309 @@
 {
-  "date": "2026-12-03",
-  "updated": "2026-12-03T20:32:50+0000",
+  "date": "2026-12-04",
+  "updated": "2026-12-03T21:02:55+0000",
   "races": [
     {
-      "time": "16:30",
-      "meeting": "Southwell",
-      "name": "Midnite Built Different Handicap",
-      "class": "5",
-      "distance": "4f 214y",
-      "riders": 12,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Blinky",
-          "jockey": "Cam Hardie",
-          "cd": 1,
-          "days": 14,
-          "odds": "14/1",
-          "mark": null,
-          "pos": 12,
-          "res": "LOSE",
-          "stake": 264.72,
-          "ret": -264.72,
-          "bank": 26207.39
-        }
-      ]
-    },
-    {
-      "time": "17:30",
-      "meeting": "Southwell",
-      "name": "Midnite Ain't Your Grandad's Bookie Handicap",
-      "class": "5",
-      "distance": "1m 3f 23y",
+      "time": "16:45",
+      "meeting": "Newcastle",
+      "name": "Make The Move To Midnite Handicap",
+      "class": "4",
+      "distance": "5f",
       "riders": 10,
       "settled": true,
       "sel": [
         {
           "rank": 1,
-          "horse": "Tortured Soul",
-          "jockey": "C Lee",
-          "cd": 3,
-          "days": 12,
-          "odds": "5/1",
+          "horse": "Paddy's Day",
+          "jockey": "Alex Jary",
+          "cd": 7,
+          "days": 15,
+          "odds": "3/1",
           "mark": null,
-          "pos": 3,
-          "res": "PLACE",
-          "stake": 262.07,
-          "ret": 327.59,
-          "bank": 26534.98
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        },
+        {
+          "rank": 2,
+          "horse": "Dark Kestrel",
+          "jockey": "Cam Hardie",
+          "cd": 4,
+          "days": 17,
+          "odds": "25/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        },
+        {
+          "rank": 3,
+          "horse": "Our Absent Friends",
+          "jockey": "Rowan Scott",
+          "cd": 3,
+          "days": 15,
+          "odds": "33/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        }
+      ]
+    },
+    {
+      "time": "16:55",
+      "meeting": "Dundalk",
+      "name": "Christmas Party Nights At Dundalk Stadium Handicap",
+      "class": "",
+      "distance": "5f",
+      "riders": 11,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Collective Power",
+          "jockey": "Patrick McGettigan",
+          "cd": 2,
+          "days": 9,
+          "odds": "6/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        },
+        {
+          "rank": 2,
+          "horse": "Cuban Grey",
+          "jockey": "Rory Mulligan",
+          "cd": 2,
+          "days": 9,
+          "odds": "10/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        }
+      ]
+    },
+    {
+      "time": "17:45",
+      "meeting": "Newcastle",
+      "name": "AWC Season 14 Has Begun Handicap (Div 2)",
+      "class": "6",
+      "distance": "1m 5y",
+      "riders": 13,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Pallas Lord",
+          "jockey": "Sean Kirrane",
+          "cd": 5,
+          "days": 11,
+          "odds": "11/2",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        }
+      ]
+    },
+    {
+      "time": "18:00",
+      "meeting": "Dundalk",
+      "name": "BAR 1 Betting 'Proud Sponsors Of Irish Racing' Handicap",
+      "class": "",
+      "distance": "1m",
+      "riders": 11,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Carolina Jetstream",
+          "jockey": "Donagh O'Connor",
+          "cd": 2,
+          "days": 28,
+          "odds": "4/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        },
+        {
+          "rank": 2,
+          "horse": "Exquisite Acclaim",
+          "jockey": "Rory Cleary",
+          "cd": 3,
+          "days": 9,
+          "odds": "12/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        }
+      ]
+    },
+    {
+      "time": "18:15",
+      "meeting": "Newcastle",
+      "name": "Midnite A Next Generation Betting App Handicap",
+      "class": "6",
+      "distance": "5f",
+      "riders": 14,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Too Much",
+          "jockey": "Kaiya Fraser",
+          "cd": 1,
+          "days": 11,
+          "odds": "3/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        },
+        {
+          "rank": 2,
+          "horse": "Golden Havana",
+          "jockey": "Rhys Elliott",
+          "cd": 1,
+          "days": 9,
+          "odds": "10/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        },
+        {
+          "rank": 3,
+          "horse": "Water Of Leith",
+          "jockey": "P Mulrennan",
+          "cd": 1,
+          "days": 11,
+          "odds": "10/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
+        }
+      ]
+    },
+    {
+      "time": "18:30",
+      "meeting": "Dundalk",
+      "name": "Caroline Coleman-McLernon Memorial Handicap (0-60) (Div 1)",
+      "class": "",
+      "distance": "1m",
+      "riders": 17,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Morning Approach",
+          "jockey": "Megan Telford-Kelly",
+          "cd": 2,
+          "days": 23,
+          "odds": "10/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
         }
       ]
     },
     {
       "time": "18:45",
-      "meeting": "Chelmsford City",
+      "meeting": "Newcastle",
       "name": "Midnite Built Different Handicap",
-      "class": "4",
-      "distance": "5f",
-      "riders": 6,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Tan Rapido",
-          "jockey": "Paddy Bradley",
-          "cd": 1,
-          "days": 12,
-          "odds": "4/1",
-          "mark": null,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 265.35,
-          "ret": 1061.4,
-          "bank": 27596.38
-        }
-      ]
-    },
-    {
-      "time": "20:15",
-      "meeting": "Chelmsford City",
-      "name": "Make The Move To Midnite Handicap (GBBPlus Race)",
-      "class": "4",
-      "distance": "1m 2f",
-      "riders": 5,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Wyld Bill",
-          "jockey": "Laura Pearson",
-          "cd": 2,
-          "days": 11,
-          "odds": "12/1",
-          "mark": null,
-          "pos": 1,
-          "res": "WIN",
-          "stake": 275.96,
-          "ret": 3311.52,
-          "bank": 30907.9
-        }
-      ]
-    },
-    {
-      "time": "20:30",
-      "meeting": "Southwell",
-      "name": "Midnite Its Actually Pretty Good Handicap",
       "class": "6",
-      "distance": "6f 16y",
-      "riders": 9,
+      "distance": "6f",
+      "riders": 13,
       "settled": true,
       "sel": [
         {
           "rank": 1,
-          "horse": "Fantasy Obsessor",
-          "jockey": "Jason Hart",
-          "cd": 1,
-          "days": 7,
-          "odds": "6/1",
+          "horse": "Bright",
+          "jockey": "Cieren Fallon",
+          "cd": 2,
+          "days": 13,
+          "odds": "16/1",
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 309.08,
+          "stake": 310.58,
           "ret": null,
-          "bank": 30907.9
+          "bank": 31057.81
         },
         {
           "rank": 2,
-          "horse": "Delagate This Lord",
-          "jockey": "Billy Garritty",
+          "horse": "Penny Mountain",
+          "jockey": "Greg Fairley",
           "cd": 1,
-          "days": 8,
-          "odds": "6/1",
+          "days": 2,
+          "odds": "25/1",
           "mark": null,
           "pos": 0,
           "res": null,
-          "stake": 309.08,
+          "stake": 310.58,
           "ret": null,
-          "bank": 30907.9
+          "bank": 31057.81
+        }
+      ]
+    },
+    {
+      "time": "19:00",
+      "meeting": "Dundalk",
+      "name": "Caroline Coleman-McLernon Memorial Handicap (0-60) (Div 2)",
+      "class": "",
+      "distance": "1m",
+      "riders": 17,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Rampage",
+          "jockey": "Sadhbh Tormey",
+          "cd": 2,
+          "days": 9,
+          "odds": "12/1",
+          "mark": null,
+          "pos": 0,
+          "res": null,
+          "stake": 310.58,
+          "ret": null,
+          "bank": 31057.81
         }
       ]
     }
   ],
   "bank": {
-    "start": 26472.11,
-    "stake": 264.72,
-    "end": 30907.9
+    "start": 31057.81,
+    "stake": 310.58,
+    "end": 31057.81
   }
 }
