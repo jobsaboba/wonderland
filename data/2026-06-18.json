@@ -1,6 +1,6 @@
 {
   "date": "2026-06-18",
-  "updated": "2026-12-05T06:07:14+0000",
+  "updated": "2026-12-05T13:02:38+0000",
   "races": [
     {
       "time": "17:30",
@@ -30,6 +30,9 @@
           "best_win_mark": null,
           "best_track_win_mark": null,
           "best_cd_win_mark": null,
+          "best_cd_speed": null,
+          "best_speed": null,
+          "last_win_speed": null,
           "cd_wins": 1,
           "track_wins": 1,
           "pos": 6,

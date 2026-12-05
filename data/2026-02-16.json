@@ -1,6 +1,6 @@
 {
   "date": "2026-02-16",
-  "updated": "2026-12-05T06:07:00+0000",
+  "updated": "2026-12-05T13:02:27+0000",
   "races": [
     {
       "time": "17:00",
@@ -30,6 +30,9 @@
           "best_win_mark": 71,
           "best_track_win_mark": 68,
           "best_cd_win_mark": 68,
+          "best_cd_speed": null,
+          "best_speed": null,
+          "last_win_speed": null,
           "cd_wins": 2,
           "track_wins": 2,
           "pos": 2,
@@ -68,6 +71,9 @@
           "best_win_mark": 70,
           "best_track_win_mark": null,
           "best_cd_win_mark": null,
+          "best_cd_speed": null,
+          "best_speed": null,
+          "last_win_speed": null,
           "cd_wins": 0,
           "track_wins": 0,
           "pos": 2,
@@ -106,6 +112,9 @@
           "best_win_mark": 65,
           "best_track_win_mark": null,
           "best_cd_win_mark": null,
+          "best_cd_speed": null,
+          "best_speed": null,
+          "last_win_speed": null,
           "cd_wins": 0,
           "track_wins": 1,
           "pos": 1,
