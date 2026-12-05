@@ -1,10 +1,87 @@
 {
   "date": "2026-01-05",
-  "updated": "2026-12-04T23:32:02+0000",
-  "races": [],
+  "updated": "2026-12-05T06:06:56+0000",
+  "races": [
+    {
+      "time": "18:30",
+      "meeting": "Wolverhampton",
+      "name": "Always Gamble Responsibly At BetMGM Fillies' Handicap",
+      "class": "4",
+      "distance": "1m 142y",
+      "riders": 5,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Great Mates",
+          "jockey": "Darragh Keenan",
+          "cd": 1,
+          "days": 44,
+          "odds": "4/1",
+          "mark": 0,
+          "mark_state": "at_mark",
+          "at_or_below": true,
+          "stale_waived": true,
+          "ref_bha": 76,
+          "ref_scope": "C+D",
+          "ref_date": "2025-11-22",
+          "lifetime_wins": 1,
+          "lifetime_runs": 5,
+          "best_win_mark": 76,
+          "best_track_win_mark": 76,
+          "best_cd_win_mark": 76,
+          "cd_wins": 1,
+          "track_wins": 1,
+          "pos": 0,
+          "res": null,
+          "stake": 0.1,
+          "ret": null,
+          "bank": 9.84
+        }
+      ]
+    },
+    {
+      "time": "20:00",
+      "meeting": "Wolverhampton",
+      "name": "Join The Midnite Movement Handicap",
+      "class": "6",
+      "distance": "5f 21y",
+      "riders": 11,
+      "settled": true,
+      "sel": [
+        {
+          "rank": 1,
+          "horse": "Second Collection",
+          "jockey": "Matthew Slater",
+          "cd": 2,
+          "days": 3,
+          "odds": "12/1",
+          "mark": 0,
+          "mark_state": "at_mark",
+          "at_or_below": true,
+          "stale_waived": false,
+          "ref_bha": 45,
+          "ref_scope": "C+D",
+          "ref_date": "2026-02-17",
+          "lifetime_wins": 4,
+          "lifetime_runs": 44,
+          "best_win_mark": 68,
+          "best_track_win_mark": 52,
+          "best_cd_win_mark": 52,
+          "cd_wins": 2,
+          "track_wins": 2,
+          "pos": 0,
+          "res": null,
+          "stake": 0.1,
+          "ret": null,
+          "bank": 9.84
+        }
+      ]
+    }
+  ],
   "bank": {
-    "start": 11.32,
-    "stake": 0.11,
-    "end": 11.32
+    "start": 9.84,
+    "stake": 0.1,
+    "end": 9.84
   }
 }

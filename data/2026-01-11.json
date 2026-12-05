@@ -1,45 +1,7 @@
 {
   "date": "2026-01-11",
-  "updated": "2026-12-04T23:32:03+0000",
+  "updated": "2026-12-05T06:06:57+0000",
   "races": [
-    {
-      "time": "14:12",
-      "meeting": "Chelmsford City",
-      "name": "Betfred Best Odds All Races Handicap",
-      "class": "5",
-      "distance": "6f",
-      "riders": 10,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Em Four",
-          "jockey": "C J Whiteley",
-          "cd": 2,
-          "days": 9,
-          "odds": "7/2",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 5,
-          "res": "LOSE",
-          "stake": 0.15,
-          "ret": -0.15,
-          "bank": 14.36
-        }
-      ]
-    },
     {
       "time": "15:42",
       "meeting": "Chelmsford City",
@@ -58,30 +20,30 @@
           "odds": "28/1",
           "mark": null,
           "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
+          "at_or_below": false,
+          "stale_waived": false,
           "ref_bha": null,
           "ref_scope": null,
           "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
+          "lifetime_wins": 2,
+          "lifetime_runs": 9,
           "best_win_mark": null,
           "best_track_win_mark": null,
           "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
+          "cd_wins": 1,
+          "track_wins": 1,
           "pos": 10,
           "res": "LOSE",
-          "stake": 0.14,
-          "ret": -0.14,
-          "bank": 14.22
+          "stake": 0.13,
+          "ret": -0.13,
+          "bank": 12.82
         }
       ]
     }
   ],
   "bank": {
-    "start": 14.51,
-    "stake": 0.15,
-    "end": 14.22
+    "start": 12.95,
+    "stake": 0.13,
+    "end": 12.82
   }
 }

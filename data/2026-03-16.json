@@ -1,6 +1,6 @@
 {
   "date": "2026-03-16",
-  "updated": "2026-12-04T23:32:08+0000",
+  "updated": "2026-12-05T06:07:03+0000",
   "races": [
     {
       "time": "19:30",
@@ -18,59 +18,32 @@
           "cd": 1,
           "days": 18,
           "odds": "9/2",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
+          "mark": 0,
+          "mark_state": "at_mark",
+          "at_or_below": true,
+          "stale_waived": false,
+          "ref_bha": 68,
+          "ref_scope": "C+D",
+          "ref_date": "2025-01-20",
+          "lifetime_wins": 5,
+          "lifetime_runs": 37,
+          "best_win_mark": 71,
+          "best_track_win_mark": 68,
+          "best_cd_win_mark": 68,
+          "cd_wins": 1,
+          "track_wins": 1,
           "pos": 2,
           "res": "PLACE",
-          "stake": 3.63,
-          "ret": 4.08,
-          "bank": 366.67
-        },
-        {
-          "rank": 2,
-          "horse": "Twilight Madness",
-          "jockey": "Alistair Rawlinson",
-          "cd": 1,
-          "days": 14,
-          "odds": "9/1",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 3,
-          "res": "LOSE",
-          "stake": 3.67,
-          "ret": -3.67,
-          "bank": 363.0
+          "stake": 0.93,
+          "ret": 1.05,
+          "bank": 93.82
         }
       ]
     }
   ],
   "bank": {
-    "start": 362.59,
-    "stake": 3.63,
-    "end": 363.0
+    "start": 92.77,
+    "stake": 0.93,
+    "end": 93.82
   }
 }

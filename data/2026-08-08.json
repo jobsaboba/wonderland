@@ -1,49 +1,10 @@
 {
   "date": "2026-08-08",
-  "updated": "2026-12-04T23:32:21+0000",
-  "races": [
-    {
-      "time": "18:40",
-      "meeting": "Lingfield",
-      "name": "Hewanorra Handicap",
-      "class": "4",
-      "distance": "7f 1y",
-      "riders": 7,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Port Road",
-          "jockey": "Harry Davies",
-          "cd": 1,
-          "days": 28,
-          "odds": "11/1",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 4,
-          "res": "LOSE",
-          "stake": 34.22,
-          "ret": -34.22,
-          "bank": 3388.27
-        }
-      ]
-    }
-  ],
+  "updated": "2026-12-05T06:07:20+0000",
+  "races": [],
   "bank": {
-    "start": 3422.49,
-    "stake": 34.22,
-    "end": 3388.27
+    "start": 617.59,
+    "stake": 6.18,
+    "end": 617.59
   }
 }

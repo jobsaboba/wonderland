@@ -1,6 +1,6 @@
 {
   "date": "2026-11-13",
-  "updated": "2026-12-04T23:32:29+0000",
+  "updated": "2026-12-05T06:07:30+0000",
   "races": [
     {
       "time": "18:00",
@@ -13,75 +13,37 @@
       "sel": [
         {
           "rank": 1,
-          "horse": "Eddie G",
-          "jockey": "Gavin Ryan",
-          "cd": 1,
-          "days": 14,
-          "odds": "8/1",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 7,
+          "horse": "Daamberdiplomat",
+          "jockey": "Adam Caffrey",
+          "cd": 3,
+          "days": 392,
+          "odds": "25/1",
+          "mark": -1,
+          "mark_state": "dropped",
+          "at_or_below": true,
+          "stale_waived": true,
+          "ref_bha": 90,
+          "ref_scope": "C+D",
+          "ref_date": "2024-12-13",
+          "lifetime_wins": 6,
+          "lifetime_runs": 32,
+          "best_win_mark": 90,
+          "best_track_win_mark": 90,
+          "best_cd_win_mark": 90,
+          "cd_wins": 3,
+          "track_wins": 4,
+          "pos": 8,
           "res": "LOSE",
-          "stake": 67.27,
-          "ret": -67.27,
-          "bank": 6659.7
-        }
-      ]
-    },
-    {
-      "time": "20:00",
-      "meeting": "Dundalk",
-      "name": "BAR 1 Betting 'Best Odds Guaranteed Overnight' Handicap",
-      "class": "",
-      "distance": "1m 2f 150y",
-      "riders": 11,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Unterberg",
-          "jockey": "Ben Coen",
-          "cd": 2,
-          "days": 14,
-          "odds": "17/2",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 7,
-          "res": "LOSE",
-          "stake": 66.6,
-          "ret": -66.6,
-          "bank": 6593.1
+          "stake": 5.32,
+          "ret": -5.32,
+          "bank": 526.36
         }
       ]
     }
   ],
   "bank": {
-    "start": 6726.97,
-    "stake": 67.27,
-    "end": 6593.1
+    "start": 531.68,
+    "stake": 5.32,
+    "end": 526.36
   }
 }

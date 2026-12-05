@@ -134,10 +134,11 @@
 <div id="app"><div class="err">Loading…</div></div>
 
 <footer class="hint">
-  UK all-weather handicaps · C+D winners dropping below their winning
-  mark · ran within 28 days · priced 3/1–10/1 · freshest first,
-  max three a race · stake 1% of bankroll · win odds / place ¼ odds.<br>
-  <span class="cp">© Dave Court · Sandstorm v2.4</span>
+  UK all-weather handicaps · C+D winners at or below their latest
+  winning mark · stale runs allowed at/below the mark · priced 3/1–33/1 ·
+  shortest odds first, max three unverified a race · stake 1% of bankroll ·
+  win odds / place ¼ odds.<br>
+  <span class="cp">© Dave Court · Sandstorm v6</span>
   <span id="updated"></span>
 </footer>
 
@@ -227,7 +228,7 @@ function render(){
   const app = $("app");
   app.innerHTML = "";
   if(!races.length){
-    app.innerHTML = '<div class="err">No droppers today — no C+D winner was rated below its mark.</div>';
+    app.innerHTML = '<div class="err">No qualifiers today — no C+D winner was rated at or below its winning mark.</div>';
   }
   for(const rc of races){
     try{ app.appendChild(raceCard(rc)); }
@@ -269,6 +270,12 @@ function raceCard(rc){
     chips.push(`<span class="bchip days">${s.days}d since run</span>`);
     if(s.mark != null && s.mark < 0)
       chips.push(`<span class="bchip mark">−${Math.abs(s.mark)}lb off mark</span>`);
+    if(s.mark === 0)
+      chips.push(`<span class="bchip mark">at winning mark</span>`);
+    if(s.stale_waived)
+      chips.push(`<span class="bchip mark">stale run allowed</span>`);
+    if(s.lifetime_wins != null)
+      chips.push(`<span class="bchip">${esc(s.lifetime_wins)}W · best ${esc(s.best_win_mark ?? "—")}</span>`);
     chips.push(`<span class="bchip">${esc(s.odds || "")}</span>`);
     const node = document.createElement("div");
     node.className = "sel";

@@ -1,6 +1,6 @@
 {
   "date": "2026-09-14",
-  "updated": "2026-12-04T23:32:24+0000",
+  "updated": "2026-12-05T06:07:24+0000",
   "races": [
     {
       "time": "16:30",
@@ -18,32 +18,32 @@
           "cd": 1,
           "days": 12,
           "odds": "17/2",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
+          "mark": -4,
+          "mark_state": "dropped",
+          "at_or_below": true,
+          "stale_waived": false,
+          "ref_bha": 58,
+          "ref_scope": "C+D",
+          "ref_date": "2026-01-28",
+          "lifetime_wins": 4,
+          "lifetime_runs": 29,
+          "best_win_mark": 64,
+          "best_track_win_mark": 58,
+          "best_cd_win_mark": 58,
+          "cd_wins": 1,
+          "track_wins": 2,
           "pos": 10,
           "res": "LOSE",
-          "stake": 43.94,
-          "ret": -43.94,
-          "bank": 4350.45
+          "stake": 6.12,
+          "ret": -6.12,
+          "bank": 605.84
         }
       ]
     }
   ],
   "bank": {
-    "start": 4394.39,
-    "stake": 43.94,
-    "end": 4350.45
+    "start": 611.96,
+    "stake": 6.12,
+    "end": 605.84
   }
 }

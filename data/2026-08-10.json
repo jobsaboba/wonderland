@@ -1,6 +1,6 @@
 {
   "date": "2026-08-10",
-  "updated": "2026-12-04T23:32:21+0000",
+  "updated": "2026-12-05T06:07:20+0000",
   "races": [
     {
       "time": "16:00",
@@ -13,37 +13,37 @@
       "sel": [
         {
           "rank": 1,
-          "horse": "Knight Templar",
-          "jockey": "David Probert",
-          "cd": 2,
-          "days": 17,
-          "odds": "33/1",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 10,
+          "horse": "Barenboim",
+          "jockey": "Pierre-Louis Jamin",
+          "cd": 1,
+          "days": 33,
+          "odds": "22/1",
+          "mark": 0,
+          "mark_state": "at_mark",
+          "at_or_below": true,
+          "stale_waived": true,
+          "ref_bha": 76,
+          "ref_scope": "C+D",
+          "ref_date": "2026-01-07",
+          "lifetime_wins": 6,
+          "lifetime_runs": 48,
+          "best_win_mark": 91,
+          "best_track_win_mark": 78,
+          "best_cd_win_mark": 76,
+          "cd_wins": 1,
+          "track_wins": 2,
+          "pos": 11,
           "res": "LOSE",
-          "stake": 33.88,
-          "ret": -33.88,
-          "bank": 3354.39
+          "stake": 6.18,
+          "ret": -6.18,
+          "bank": 611.41
         }
       ]
     }
   ],
   "bank": {
-    "start": 3388.27,
-    "stake": 33.88,
-    "end": 3354.39
+    "start": 617.59,
+    "stake": 6.18,
+    "end": 611.41
   }
 }

@@ -1,45 +1,7 @@
 {
   "date": "2026-05-27",
-  "updated": "2026-12-04T23:32:14+0000",
+  "updated": "2026-12-05T06:07:12+0000",
   "races": [
-    {
-      "time": "16:25",
-      "meeting": "Kempton",
-      "name": "Unibet More Extra Place Races Apprentice Handicap",
-      "class": "5",
-      "distance": "1m",
-      "riders": 14,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Valentine Boy",
-          "jockey": "Jack Dace",
-          "cd": 2,
-          "days": 23,
-          "odds": "6/1",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 4,
-          "res": "LOSE",
-          "stake": 10.01,
-          "ret": -10.01,
-          "bank": 990.87
-        }
-      ]
-    },
     {
       "time": "19:00",
       "meeting": "Kempton",
@@ -58,23 +20,23 @@
           "odds": "4/1",
           "mark": null,
           "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
+          "at_or_below": false,
+          "stale_waived": false,
           "ref_bha": null,
           "ref_scope": null,
           "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
+          "lifetime_wins": 1,
+          "lifetime_runs": 6,
           "best_win_mark": null,
           "best_track_win_mark": null,
           "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
+          "cd_wins": 1,
+          "track_wins": 1,
           "pos": 1,
           "res": "WIN",
-          "stake": 9.91,
-          "ret": 39.64,
-          "bank": 1030.51
+          "stake": 3.1,
+          "ret": 12.4,
+          "bank": 322.08
         }
       ]
     },
@@ -89,37 +51,37 @@
       "sel": [
         {
           "rank": 1,
-          "horse": "Gooloogong",
-          "jockey": "N Callan",
-          "cd": 2,
-          "days": 23,
-          "odds": "5/1",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 4,
+          "horse": "Robusto",
+          "jockey": "Harry Vigors",
+          "cd": 1,
+          "days": 40,
+          "odds": "25/1",
+          "mark": 0,
+          "mark_state": "at_mark",
+          "at_or_below": true,
+          "stale_waived": true,
+          "ref_bha": 79,
+          "ref_scope": "C+D",
+          "ref_date": "2024-07-10",
+          "lifetime_wins": 6,
+          "lifetime_runs": 36,
+          "best_win_mark": 79,
+          "best_track_win_mark": 79,
+          "best_cd_win_mark": 79,
+          "cd_wins": 1,
+          "track_wins": 1,
+          "pos": 5,
           "res": "LOSE",
-          "stake": 10.31,
-          "ret": -10.31,
-          "bank": 1020.2
+          "stake": 3.22,
+          "ret": -3.22,
+          "bank": 318.86
         }
       ]
     }
   ],
   "bank": {
-    "start": 1000.88,
-    "stake": 10.01,
-    "end": 1020.2
+    "start": 309.68,
+    "stake": 3.1,
+    "end": 318.86
   }
 }

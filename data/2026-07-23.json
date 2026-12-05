@@ -1,49 +1,10 @@
 {
   "date": "2026-07-23",
-  "updated": "2026-12-04T23:32:19+0000",
-  "races": [
-    {
-      "time": "18:46",
-      "meeting": "Southwell",
-      "name": "Free Tips On attheraces.com Handicap",
-      "class": "6",
-      "distance": "1m 4f 14y",
-      "riders": 10,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Lednikov",
-          "jockey": "Elle-May Croot",
-          "cd": 3,
-          "days": 16,
-          "odds": "13/2",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 4,
-          "res": "LOSE",
-          "stake": 24.24,
-          "ret": -24.24,
-          "bank": 2400.16
-        }
-      ]
-    }
-  ],
+  "updated": "2026-12-05T06:07:18+0000",
+  "races": [],
   "bank": {
-    "start": 2424.4,
-    "stake": 24.24,
-    "end": 2400.16
+    "start": 499.96,
+    "stake": 5.0,
+    "end": 499.96
   }
 }

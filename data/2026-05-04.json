@@ -1,49 +1,10 @@
 {
   "date": "2026-05-04",
-  "updated": "2026-12-04T23:32:12+0000",
-  "races": [
-    {
-      "time": "15:55",
-      "meeting": "Kempton",
-      "name": "Injured Jockeys Fund Handicap",
-      "class": "5",
-      "distance": "1m 2f 219y",
-      "riders": 10,
-      "settled": true,
-      "sel": [
-        {
-          "rank": 1,
-          "horse": "Dust Cover",
-          "jockey": "Paddy Bradley",
-          "cd": 1,
-          "days": 22,
-          "odds": "7/2",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": null,
-          "stale_waived": null,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 2,
-          "res": "PLACE",
-          "stake": 7.63,
-          "ret": 6.68,
-          "bank": 769.34
-        }
-      ]
-    }
-  ],
+  "updated": "2026-12-05T06:07:09+0000",
+  "races": [],
   "bank": {
-    "start": 762.66,
-    "stake": 7.63,
-    "end": 769.34
+    "start": 236.37,
+    "stake": 2.36,
+    "end": 236.37
   }
 }
