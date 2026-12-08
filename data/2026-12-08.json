@@ -1,6 +1,6 @@
 {
   "date": "2026-12-08",
-  "updated": "2026-12-08T19:32:54+0000",
+  "updated": "2026-12-08T20:02:59+0000",
   "races": [
     {
       "time": "13:25",
@@ -300,11 +300,11 @@
           "last_win_speed": 100.4,
           "cd_wins": 3,
           "track_wins": 3,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 38.71,
-          "ret": null,
-          "bank": 3871.47
+          "ret": -38.71,
+          "bank": 3832.76
         },
         {
           "rank": 2,
@@ -330,11 +330,11 @@
           "last_win_speed": 102.2,
           "cd_wins": 1,
           "track_wins": 4,
-          "pos": 0,
-          "res": null,
-          "stake": 38.71,
-          "ret": null,
-          "bank": 3871.47
+          "pos": 8,
+          "res": "LOSE",
+          "stake": 38.33,
+          "ret": -38.33,
+          "bank": 3794.43
         },
         {
           "rank": 3,
@@ -360,11 +360,11 @@
           "last_win_speed": 100.0,
           "cd_wins": 2,
           "track_wins": 2,
-          "pos": 0,
-          "res": null,
-          "stake": 38.71,
-          "ret": null,
-          "bank": 3871.47
+          "pos": 12,
+          "res": "LOSE",
+          "stake": 37.94,
+          "ret": -37.94,
+          "bank": 3756.49
         },
         {
           "rank": 4,
@@ -390,11 +390,11 @@
           "last_win_speed": 100.0,
           "cd_wins": 1,
           "track_wins": 1,
-          "pos": 0,
-          "res": null,
-          "stake": 38.71,
-          "ret": null,
-          "bank": 3871.47
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 37.56,
+          "ret": -37.56,
+          "bank": 3718.93
         }
       ]
     },
@@ -431,11 +431,11 @@
           "last_win_speed": 100.7,
           "cd_wins": 1,
           "track_wins": 1,
-          "pos": 0,
-          "res": null,
-          "stake": 38.71,
-          "ret": null,
-          "bank": 3871.47
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 37.19,
+          "ret": 74.38,
+          "bank": 3793.31
         },
         {
           "rank": 2,
@@ -463,9 +463,9 @@
           "track_wins": 1,
           "pos": 0,
           "res": null,
-          "stake": 38.71,
+          "stake": 37.93,
           "ret": null,
-          "bank": 3871.47
+          "bank": 3793.31
         }
       ]
     }
@@ -473,6 +473,6 @@
   "bank": {
     "start": 3526.23,
     "stake": 35.26,
-    "end": 3871.47
+    "end": 3793.31
   }
 }
