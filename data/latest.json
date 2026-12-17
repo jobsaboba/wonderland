@@ -1,6 +1,6 @@
 {
   "date": "2026-12-17",
-  "updated": "2026-12-17T14:33:33+0000",
+  "updated": "2026-12-17T15:03:20+0000",
   "races": [
     {
       "time": "11:10",
@@ -76,11 +76,11 @@
           "last_win_speed": null,
           "cd_wins": null,
           "track_wins": null,
-          "pos": 0,
-          "res": null,
+          "pos": 7,
+          "res": "LOSE",
           "stake": 76.76,
-          "ret": null,
-          "bank": 7675.79
+          "ret": -76.76,
+          "bank": 7599.03
         }
       ]
     },
@@ -119,9 +119,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 76.76,
+          "stake": 75.99,
           "ret": null,
-          "bank": 7675.79
+          "bank": 7599.03
         },
         {
           "rank": 2,
@@ -149,9 +149,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 76.76,
+          "stake": 75.99,
           "ret": null,
-          "bank": 7675.79
+          "bank": 7599.03
         }
       ]
     },
@@ -190,9 +190,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 76.76,
+          "stake": 75.99,
           "ret": null,
-          "bank": 7675.79
+          "bank": 7599.03
         }
       ]
     },
@@ -231,9 +231,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 76.76,
+          "stake": 75.99,
           "ret": null,
-          "bank": 7675.79
+          "bank": 7599.03
         },
         {
           "rank": 2,
@@ -261,9 +261,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 76.76,
+          "stake": 75.99,
           "ret": null,
-          "bank": 7675.79
+          "bank": 7599.03
         }
       ]
     },
@@ -302,9 +302,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 76.76,
+          "stake": 75.99,
           "ret": null,
-          "bank": 7675.79
+          "bank": 7599.03
         }
       ]
     }
@@ -312,6 +312,6 @@
   "bank": {
     "start": 7753.32,
     "stake": 77.53,
-    "end": 7675.79
+    "end": 7599.03
   }
 }
