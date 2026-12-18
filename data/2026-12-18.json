@@ -1,6 +1,6 @@
 {
   "date": "2026-12-18",
-  "updated": "2026-12-18T19:03:54+0000",
+  "updated": "2026-12-18T19:33:06+0000",
   "races": [
     {
       "time": "15:08",
@@ -674,11 +674,11 @@
           "last_win_speed": null,
           "cd_wins": null,
           "track_wins": null,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 123.46,
-          "ret": null,
-          "bank": 12346.33
+          "ret": -123.46,
+          "bank": 12222.87
         }
       ]
     },
@@ -715,11 +715,11 @@
           "last_win_speed": null,
           "cd_wins": null,
           "track_wins": null,
-          "pos": 0,
-          "res": null,
-          "stake": 123.46,
-          "ret": null,
-          "bank": 12346.33
+          "pos": 3,
+          "res": "PLACE",
+          "stake": 122.23,
+          "ret": 137.51,
+          "bank": 12360.38
         }
       ]
     },
@@ -758,9 +758,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 123.46,
+          "stake": 123.6,
           "ret": null,
-          "bank": 12346.33
+          "bank": 12360.38
         },
         {
           "rank": 2,
@@ -788,9 +788,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 123.46,
+          "stake": 123.6,
           "ret": null,
-          "bank": 12346.33
+          "bank": 12360.38
         },
         {
           "rank": 3,
@@ -818,9 +818,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 123.46,
+          "stake": 123.6,
           "ret": null,
-          "bank": 12346.33
+          "bank": 12360.38
         }
       ]
     },
@@ -859,9 +859,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 123.46,
+          "stake": 123.6,
           "ret": null,
-          "bank": 12346.33
+          "bank": 12360.38
         }
       ]
     }
@@ -869,6 +869,6 @@
   "bank": {
     "start": 8446.34,
     "stake": 84.46,
-    "end": 12346.33
+    "end": 12360.38
   }
 }
