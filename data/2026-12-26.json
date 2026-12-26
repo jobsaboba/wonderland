@@ -1,6 +1,6 @@
 {
   "date": "2026-12-26",
-  "updated": "2026-12-26T15:35:03+0000",
+  "updated": "2026-12-26T16:04:58+0000",
   "races": [
     {
       "time": "11:15",
@@ -218,11 +218,11 @@
           "last_win_speed": 97.2,
           "cd_wins": 3,
           "track_wins": 5,
-          "pos": 0,
-          "res": null,
+          "pos": 2,
+          "res": "PLACE",
           "stake": 204.71,
-          "ret": null,
-          "bank": 20471.36
+          "ret": 204.71,
+          "bank": 20676.07
         }
       ]
     },
@@ -259,11 +259,11 @@
           "last_win_speed": 102.6,
           "cd_wins": 2,
           "track_wins": 2,
-          "pos": 0,
-          "res": null,
-          "stake": 204.71,
-          "ret": null,
-          "bank": 20471.36
+          "pos": 4,
+          "res": "LOSE",
+          "stake": 206.76,
+          "ret": -206.76,
+          "bank": 20469.31
         }
       ]
     },
@@ -302,9 +302,9 @@
           "track_wins": null,
           "pos": 0,
           "res": null,
-          "stake": 204.71,
+          "stake": 204.69,
           "ret": null,
-          "bank": 20471.36
+          "bank": 20469.31
         }
       ]
     },
@@ -343,9 +343,9 @@
           "track_wins": 2,
           "pos": 0,
           "res": null,
-          "stake": 204.71,
+          "stake": 204.69,
           "ret": null,
-          "bank": 20471.36
+          "bank": 20469.31
         }
       ]
     },
@@ -384,9 +384,9 @@
           "track_wins": 1,
           "pos": 0,
           "res": null,
-          "stake": 204.71,
+          "stake": 204.69,
           "ret": null,
-          "bank": 20471.36
+          "bank": 20469.31
         },
         {
           "rank": 2,
@@ -414,9 +414,9 @@
           "track_wins": 4,
           "pos": 0,
           "res": null,
-          "stake": 204.71,
+          "stake": 204.69,
           "ret": null,
-          "bank": 20471.36
+          "bank": 20469.31
         }
       ]
     }
@@ -424,6 +424,6 @@
   "bank": {
     "start": 19856.96,
     "stake": 198.57,
-    "end": 20471.36
+    "end": 20469.31
   }
 }
