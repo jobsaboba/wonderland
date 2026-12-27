@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-26T23:36:30+0000",
+  "updated": "2026-12-27T05:00:08+0000",
   "races": [
     {
       "time": "13:55",
@@ -237,36 +237,6 @@
       "sel": [
         {
           "rank": 1,
-          "horse": "Karakula Dancer",
-          "jockey": "Alice Bond",
-          "cd": 2,
-          "days": 20,
-          "odds": "6/1",
-          "mark": null,
-          "mark_state": "unverified",
-          "at_or_below": false,
-          "stale_waived": false,
-          "ref_bha": null,
-          "ref_scope": null,
-          "ref_date": null,
-          "lifetime_wins": null,
-          "lifetime_runs": null,
-          "best_win_mark": null,
-          "best_track_win_mark": null,
-          "best_cd_win_mark": null,
-          "best_cd_speed": null,
-          "best_speed": null,
-          "last_win_speed": null,
-          "cd_wins": null,
-          "track_wins": null,
-          "pos": 0,
-          "res": null,
-          "stake": 202.65,
-          "ret": null,
-          "bank": 20264.62
-        },
-        {
-          "rank": 2,
           "horse": "Paladin",
           "jockey": "Joe Leavy",
           "cd": 1,
@@ -296,7 +266,7 @@
           "bank": 20264.62
         },
         {
-          "rank": 3,
+          "rank": 2,
           "horse": "Serious Look",
           "jockey": "R Havlin",
           "cd": 4,
