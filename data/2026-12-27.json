@@ -1,6 +1,6 @@
 {
   "date": "2026-12-27",
-  "updated": "2026-12-27T17:03:48+0000",
+  "updated": "2026-12-27T17:34:06+0000",
   "races": [
     {
       "time": "13:55",
@@ -259,11 +259,11 @@
           "last_win_speed": null,
           "cd_wins": null,
           "track_wins": null,
-          "pos": 0,
-          "res": null,
+          "pos": 4,
+          "res": "LOSE",
           "stake": 201.02,
-          "ret": null,
-          "bank": 20102.41
+          "ret": -201.02,
+          "bank": 19901.39
         },
         {
           "rank": 2,
@@ -289,11 +289,11 @@
           "last_win_speed": null,
           "cd_wins": null,
           "track_wins": null,
-          "pos": 0,
-          "res": null,
-          "stake": 201.02,
-          "ret": null,
-          "bank": 20102.41
+          "pos": 6,
+          "res": "LOSE",
+          "stake": 199.01,
+          "ret": -199.01,
+          "bank": 19702.38
         }
       ]
     }
@@ -301,6 +301,6 @@
   "bank": {
     "start": 20264.62,
     "stake": 202.65,
-    "end": 20102.41
+    "end": 19702.38
   }
 }
