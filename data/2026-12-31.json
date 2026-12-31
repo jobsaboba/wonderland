@@ -1,6 +1,6 @@
 {
   "date": "2026-12-31",
-  "updated": "2026-12-31T15:32:34+0000",
+  "updated": "2026-12-31T16:02:30+0000",
   "races": [
     {
       "time": "11:10",
@@ -147,11 +147,11 @@
           "last_win_speed": null,
           "cd_wins": null,
           "track_wins": null,
-          "pos": 0,
-          "res": null,
+          "pos": 5,
+          "res": "LOSE",
           "stake": 211.38,
-          "ret": null,
-          "bank": 21137.82
+          "ret": -211.38,
+          "bank": 20926.44
         }
       ]
     }
@@ -159,6 +159,6 @@
   "bank": {
     "start": 21784.85,
     "stake": 217.85,
-    "end": 21137.82
+    "end": 20926.44
   }
 }
